@@ -1,10 +1,11 @@
 resource "aws_route53_zone" "main" {
-  name = "noahfrost.co.uk"
+  name    = "noahfrost.co.uk"
+  comment = "HostedZone created by Route53 Registrar"
 }
 
 resource "aws_route53_record" "root" {
   zone_id = aws_route53_zone.main.zone_id
-  name    = ""
+  name    = "noahfrost.co.uk"
   type    = "A"
 
   alias {
@@ -16,7 +17,7 @@ resource "aws_route53_record" "root" {
 
 resource "aws_route53_record" "root_aaaa" {
   zone_id = aws_route53_zone.main.zone_id
-  name    = ""
+  name    = "noahfrost.co.uk"
   type    = "AAAA"
 
   alias {
