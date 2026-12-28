@@ -44,7 +44,7 @@ The deployment flow runs separately: GitHub Actions checks out the repository, a
 
 ![](screenshots/github-actions-deploy-run.png)
 
-**S3 Origin Bucket** — The noahfrost-devsecops bucket holding the deployed site: `index.html`, the resume PDF, and the images and videos directories. The workflow syncs these objects with `--delete`, so the bucket always mirrors the repository rather than accumulating stale files.
+**S3 Origin Bucket** — The noahfrost-devsecops bucket holding the deployed site: `index.html`, the CV PDF, and the images and videos directories. The workflow syncs these objects with `--delete`, so the bucket always mirrors the repository rather than accumulating stale files.
 
 ![](screenshots/s3-bucket-objects.png)
 
