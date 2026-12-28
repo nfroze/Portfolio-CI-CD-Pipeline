@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
-      - 'Resume.pdf'
+      - 'CV.pdf'
       - '*.png'
       - '*.jpg'
       - '*.jpeg'
