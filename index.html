@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Noah Frost, DevOps Engineer at ai71. Portfolio builds in zero trust architecture, supply chain security, and AI security testing on AWS, Kubernetes and Terraform.">
-    <meta name="keywords" content="DevSecOps, Cloud Security, AWS, Terraform, Kubernetes, Security Engineer, Zero Trust, Supply Chain Security">
+    <meta name="keywords" content="DevOps Engineer, Platform Engineering, Kubernetes, Terraform, GitOps, Argo CD, AWS, Azure, Google Cloud, Zero Trust, Supply Chain Security">
     <meta name="author" content="Noah Frost">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Noah Frost | DevOps Engineer">
-    <meta property="og:description" content="At ai71 I delivered an LLM-powered platform end to end into a customer&#39;s own private cloud as sole author of the deployment, and I work with the customer&#39;s technical teams and non-technical stakeholders.">
+    <meta property="og:description" content="At ai71 I&#39;m on the team that deploys and runs Ask, its enterprise AI platform, on ai71&#39;s cloud and inside clients&#39; own private clouds. I built a federal government client&#39;s staging environment, modelled on the production deployment, and covered its production as the only DevOps engineer for a week ahead of the pilot launch.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://noahfrost.co.uk">
 
@@ -18,38 +18,43 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <style>
         /* ============================================
            CSS VARIABLES
            ============================================ */
         :root {
+            color-scheme: dark;
+
             /* Colors */
-            --bg-primary: #0a0a0b;
-            --bg-secondary: #111113;
-            --bg-tertiary: #18181b;
-            --bg-card: #1c1c1f;
-            --bg-card-hover: #232326;
+            --bg-primary: #1E2631;
+            --bg-secondary: #232C39;
+            --bg-tertiary: #28323F;
+            --bg-card: #2B3645;
+            --bg-card-hover: #324052;
 
-            --text-primary: #fafafa;
-            --text-secondary: #a1a1aa;
-            --text-tertiary: #71717a;
+            --text-primary: #F4F7FA;
+            --text-secondary: #B7C2CF;
+            --text-tertiary: #94A2B3;
 
-            --accent: #3b82f6;
-            --accent-dim: rgba(59, 130, 246, 0.1);
-            --accent-glow: rgba(59, 130, 246, 0.15);
+            --accent: #8ABCF0;
+            --accent-fill: #2E6DB4;
+            --accent-fill-hover: #3476BF;
+            --accent-dim: rgba(138, 188, 240, 0.12);
+            --accent-glow: rgba(138, 188, 240, 0.18);
 
-            --border: #27272a;
-            --border-subtle: #1f1f22;
+            --border: #3A4656;
+            --border-subtle: #2C3644;
 
             /* Security accent for featured projects */
-            --security-green: #fbbf24;
-            --security-green-dim: rgba(251, 191, 36, 0.1);
+            --security-green: #D1DFEE;
+            --security-green-dim: rgba(209, 223, 238, 0.1);
 
             /* Typography */
-            --font-mono: 'JetBrains Mono', monospace;
-            --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-display: 'Unbounded', 'IBM Plex Sans', sans-serif;
+            --font-mono: 'IBM Plex Mono', monospace;
+            --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
             /* Spacing */
             --section-gap: 8rem;
@@ -178,7 +183,7 @@
             right: 0;
             z-index: 100;
             padding: 1rem 0;
-            background: rgba(10, 10, 11, 0.8);
+            background: rgba(30, 38, 49, 0.86);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border-subtle);
             transition: border-color var(--transition-fast);
@@ -418,15 +423,15 @@
         }
 
         .btn--primary {
-            background: var(--accent);
-            color: white;
-            border-color: var(--accent);
+            background: var(--accent-fill);
+            color: #FFFFFF;
+            border-color: var(--accent-fill);
         }
 
         .btn--primary:hover {
-            background: #2563eb;
-            border-color: #2563eb;
-            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+            background: var(--accent-fill-hover);
+            border-color: var(--accent-fill-hover);
+            box-shadow: 0 10px 30px rgba(46, 109, 180, 0.35);
         }
 
         .btn--secondary {
@@ -607,7 +612,7 @@
         .project-card:hover {
             border-color: var(--accent);
             transform: translateY(-4px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 20px 40px rgba(15, 20, 27, 0.4);
         }
 
         .project-card__image {
@@ -736,7 +741,7 @@
         .webapp-card:hover {
             border-color: var(--accent);
             transform: translateY(-4px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 20px 40px rgba(15, 20, 27, 0.4);
         }
 
         .webapp-card__visual {
@@ -979,7 +984,7 @@
         .cert-card:hover {
             border-color: var(--security-green);
             transform: translateY(-4px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 20px 40px rgba(15, 20, 27, 0.4);
         }
 
         .cert-card:hover .cert-card__verify {
@@ -1090,7 +1095,7 @@
            ============================================ */
 
         .footer__text a:hover {
-            color: #2563eb;
+            color: #B5D3F5;
         }
 
         /* ============================================
@@ -1112,6 +1117,41 @@
         .mb-3 { margin-bottom: 3rem; }
         .mb-4 { margin-bottom: 4rem; }
 
+
+        /* ============================================
+           CONTENT UPDATE 2026-12-28
+           The headshot and one stat tile are gone; two project cards are new.
+           ============================================ */
+        .hero > .container { width: 100%; }
+        .hero__grid { grid-template-columns: 1fr; }
+        .hero__description { max-width: 680px; }
+        @media (min-width: 769px) { .about__stats { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 768px) { .about__stat:last-child { grid-column: 1 / -1; } }
+        @media (min-width: 769px) { .recent .webapp-grid { grid-template-columns: repeat(2, 1fr); } }
+        .recent .webapp-card__visual { aspect-ratio: 2/1; }
+        .recent .webapp-card__visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .webapp-card__soon {
+            position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+            background: rgba(30, 38, 49, 0.5);
+        }
+        .webapp-card__soon span {
+            padding: 0.5rem 1rem; border: 1px solid var(--border); border-radius: 8px;
+            background: rgba(30, 38, 49, 0.9);
+            font-family: var(--font-mono); font-size: 0.9375rem; font-weight: 600; color: var(--text-primary);
+        }
+
+        /* ============================================
+           THEME 2026-12-28: headings in the display face
+           ============================================ */
+        .nav__logo, .hero__content h1, .section-header__title, .about__stat-number, .project-card__title,
+        .webapp-card__title, .homelab__phase-title, .tech-category__title, .cert-card__title, .contact__title { font-family: var(--font-display); }
+        .hero__content h1, .section-header__title, .contact__title { letter-spacing: -0.03em; }
+        .nav__logo, .about__stat-number { letter-spacing: -0.02em; }
+        .project-card__title, .webapp-card__title, .homelab__phase-title, .tech-category__title, .cert-card__title { font-weight: 500; letter-spacing: -0.02em; line-height: 1.35; }
+        @media (max-width: 768px) {
+            /* the display face is about a third wider than the mono it replaced: without this the longest heading word runs off a phone screen */
+            .section-header__title, .contact__title { font-size: min(2.5rem, 7.4vw); }
+        }
     </style>
 </head>
 <body>
@@ -1121,7 +1161,7 @@
     <nav class="nav">
         <div class="container">
             <div class="nav__inner">
-                <div class="nav__logo">noah<span>.dev</span></div>
+                <div class="nav__logo">noah<span>frost</span></div>
                 <button class="nav__toggle" id="nav-toggle">☰</button>
                 <ul class="nav__links" id="nav-links">
                     <li><a href="#about" class="nav__link">About</a></li>
@@ -1147,15 +1187,12 @@
                             <span class="hero__title-static">»</span>
                             <div class="hero__title-typing" id="typing-effect"></div>
                         </div>
-                        <p class="hero__description">At ai71 I deploy Ask, its enterprise AI platform, on client private cloud and Azure. I built a federal government client's staging as sole author and was its sole DevOps engineer through production go-live, speaking for DevOps on daily calls with the client and their hosting provider.</p>
+                        <p class="hero__description">At ai71 I'm on the team that deploys and runs Ask, its enterprise AI platform, on ai71's cloud and inside clients' own private clouds. I built a federal government client's staging environment, modelled on the production deployment, and covered its production as the only DevOps engineer for a week ahead of the pilot launch.</p>
                         <div class="hero__cta">
-                            <a href="#projects" class="btn btn--primary">View Projects</a>
+                            <a href="#recent" class="btn btn--primary">View Projects</a>
                             <a href="https://github.com/nfroze" target="_blank" class="btn btn--secondary">GitHub</a>
                             <a href="#contact" class="btn btn--secondary">Get in touch</a>
                         </div>
-                    </div>
-                    <div class="hero__image">
-                        <img src="./images/headshot.png" alt="Noah Frost">
                     </div>
                 </div>
             </div>
@@ -1171,12 +1208,8 @@
 
                 <div class="about__stats">
                     <div class="about__stat">
-                        <div class="about__stat-number">15</div>
+                        <div class="about__stat-number">20+</div>
                         <div class="about__stat-label">Portfolio Builds</div>
-                    </div>
-                    <div class="about__stat">
-                        <div class="about__stat-number">18</div>
-                        <div class="about__stat-label">Months Policing</div>
                     </div>
                     <div class="about__stat">
                         <div class="about__stat-number">3</div>
@@ -1189,15 +1222,64 @@
                 </div>
 
                 <div class="about__content">
-                    <p class="about__paragraph"><strong>18 months as a Police Constable</strong> in the Metropolitan Police taught me skills that don't appear on technical assessments: translating complex requirements for non-expert audiences, making decisions under pressure with incomplete information, and working within compliance frameworks where documentation actually matters.</p>
+                    <p class="about__paragraph"><strong>Inside a client's own private cloud</strong>, a hosting provider runs the cluster, network and storage and ai71 builds and runs everything above them. I build environments, keep them upgraded and level with production, and find the cause when something fails. For a bank, the lead engineer designed the deployment and laid its platform foundation; on that I built and installed the data stores, sign-in, the model gateway and the application services in under a day.</p>
 
-                    <p class="about__paragraph">I carried that into DevSecOps through <strong>intensive training at Cyber Agoge</strong>, led by a Global CISO with experience at KPMG, BAE Systems, and UK Government. Then I spent months building, using Claude and ChatGPT to accelerate learning, but implementing and testing everything hands-on across <strong>production-grade portfolio builds</strong>, an autonomous AI build system, and a self-hosted Kubernetes cluster with live observability.</p>
+                    <p class="about__paragraph">I got here through <strong>intensive training at Cyber Agoge</strong>, led by a Global CISO with experience at KPMG, BAE Systems, and UK Government. Then I spent months building, using Claude and ChatGPT to accelerate learning, but implementing and testing everything hands-on across <strong>production-grade portfolio builds</strong>, an autonomous AI build system, and a self-hosted Kubernetes cluster with live observability. That brought me to ai71 in April 2026.</p>
 
-                    <p class="about__paragraph">An <strong>LLM in Criminal Justice</strong> from Northumbria plus AWS, CompTIA Security+, and Terraform certifications. Zero trust architecture plus the instinct to document everything like it might end up in court.</p>
+                    <p class="about__paragraph">Before engineering I was a <strong>police constable in the Metropolitan Police Service</strong>, which left me with the instinct to document everything like it might end up in court. I hold an <strong>LLM in Criminal Justice</strong> from Northumbria plus AWS, CompTIA Security+, and Terraform certifications.</p>
                 </div>
             </div>
         </section>
 
+
+        <!-- Recent Builds Section -->
+        <section class="webapps recent" id="recent">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-header__tag">Latest</div>
+                    <h2 class="section-header__title">Recent Builds</h2>
+                    <p class="section-header__description">What I have built since joining ai71.</p>
+                </div>
+
+                <div class="webapp-grid fade-in visible">
+                    <!-- Night Shift -->
+                    <div class="webapp-card stagger-1">
+                        <div class="webapp-card__visual">
+                            <img src="./images/night-shift.gif" alt="Night Shift title card: a radar sweeps a map of the United Kingdom dotted with shops, and one dot is flagged as in stock">
+                        </div>
+                        <div class="webapp-card__content">
+                            <h3 class="webapp-card__title">Night Shift</h3>
+                            <p class="webapp-card__description">Telegram alerts when an iPhone Duo appears for pickup at UK Apple Stores. Self-hosted, one Python file, notify only. Built with Claude in November 2026; within twelve hours it alerted me and I bought the model I wanted.</p>
+                            <div class="webapp-card__tech">
+                                <span class="webapp-card__tech-tag">Python</span>
+                                <span class="webapp-card__tech-tag">Telegram</span>
+                                <span class="webapp-card__tech-tag">systemd</span>
+                            </div>
+                            <div class="webapp-card__links">
+                                <a href="https://github.com/nfroze/night-shift" target="_blank" class="webapp-card__link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Noah's World -->
+                    <div class="webapp-card webapp-card--soon stagger-2">
+                        <div class="webapp-card__visual">
+                            <img src="./images/noahs-world.jpg" alt="Noah's World in grey: a 3D office seen from above, with desks, a garden and a roster of residents">
+                            <div class="webapp-card__soon"><span>Coming soon to GitHub</span></div>
+                        </div>
+                        <div class="webapp-card__content">
+                            <h3 class="webapp-card__title">Noah's World</h3>
+                            <p class="webapp-card__description">A cosy 3D office where thirteen residents do my real Claude Code work, shown live: when a session hands work to a worker, the matching resident gets up, goes to its desk and does it. v1.0 is done; the repository is not public yet.</p>
+                            <div class="webapp-card__tech">
+                                <span class="webapp-card__tech-tag">three.js</span>
+                                <span class="webapp-card__tech-tag">Svelte</span>
+                                <span class="webapp-card__tech-tag">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- All Projects Grid Section -->
         <section class="projects" id="projects">
@@ -1750,7 +1832,7 @@
                 <div class="section-header">
                     <div class="section-header__tag">Technology</div>
                     <h2 class="section-header__title">Skills</h2>
-                    <p class="section-header__description">Tools and platforms used across the portfolio builds.</p>
+                    <p class="section-header__description">Tools and platforms I use at ai71 and across the portfolio builds.</p>
                 </div>
 
                 <div class="tech-stack__grid">
@@ -1780,8 +1862,10 @@
                                 <span class="tech-item">Kubernetes</span>
                                 <span class="tech-item">Docker</span>
                                 <span class="tech-item">Amazon EKS</span>
+                                <span class="tech-item">Google Kubernetes Engine</span>
+                                <span class="tech-item">Azure Kubernetes Service</span>
                                 <span class="tech-item">K3s</span>
-                                <span class="tech-item">ArgoCD</span>
+                                <span class="tech-item">Argo CD</span>
                                 <span class="tech-item">Kyverno</span>
                             </div>
                         </div>
@@ -1793,6 +1877,28 @@
                                 <span class="tech-item">GitLab CI</span>
                                 <span class="tech-item">Jenkins</span>
                                 <span class="tech-item">GitOps Workflows</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-category">
+                            <div class="tech-category__title">Systems &amp; Networking</div>
+                            <div class="tech-category__items">
+                                <span class="tech-item">Linux</span>
+                                <span class="tech-item">Bash</span>
+                                <span class="tech-item">Python</span>
+                                <span class="tech-item">SQL</span>
+                                <span class="tech-item">DNS</span>
+                                <span class="tech-item">TLS</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-category">
+                            <div class="tech-category__title">Platform Services</div>
+                            <div class="tech-category__items">
+                                <span class="tech-item">PostgreSQL</span>
+                                <span class="tech-item">SAML and OIDC SSO</span>
+                                <span class="tech-item">LiteLLM</span>
+                                <span class="tech-item">vLLM</span>
                             </div>
                         </div>
                     </div>
@@ -1823,6 +1929,7 @@
                                 <span class="tech-item">WireGuard</span>
                                 <span class="tech-item">Hubble</span>
                                 <span class="tech-item">Cloudflare Tunnel</span>
+                                <span class="tech-item">Cloudflare Zero Trust</span>
                                 <span class="tech-item">Network Policies</span>
                             </div>
                         </div>
@@ -1832,6 +1939,7 @@
                             <div class="tech-category__items">
                                 <span class="tech-item">HashiCorp Vault</span>
                                 <span class="tech-item">Vault Secrets Operator</span>
+                                <span class="tech-item">External Secrets Operator</span>
                                 <span class="tech-item">AWS KMS</span>
                             </div>
                         </div>
@@ -1847,6 +1955,8 @@
                                 <span class="tech-item">Datadog</span>
                                 <span class="tech-item">Splunk</span>
                                 <span class="tech-item">OpenTelemetry</span>
+                                <span class="tech-item">Sentry</span>
+                                <span class="tech-item">SigNoz</span>
                             </div>
                         </div>
                     </div>
@@ -1918,7 +2028,7 @@
                             <polyline points="7 10 12 15 17 10"/>
                             <line x1="12" y1="15" x2="12" y2="3"/>
                         </svg>
-                        Resume
+                        CV
                     </a>
                 </div>
             </div>
